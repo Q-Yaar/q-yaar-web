@@ -49,13 +49,14 @@ export const METRO_LINES: AreaConfig[] = [];
 /**
  * Metro Nearest Regions
  * GeoJSON: metro_nearest_regions.geojson
- * Features have properties: { name, line_id, ... }
- * Example: "Yellow Line (Silk Board Line)"
+ * Features have properties: { name, ref, line_index, ... }
+ * Example: "Pink Line"
  */
 export const METRO_REGIONS: AreaConfig[] = [
   { displayName: 'Green', featureProperty: 'name', geoJsonPath: '/assets/geojsons/bengaluru/metro_nearest_regions.geojson', featureIdentifier: 'Green Line' },
   { displayName: 'Yellow Line', featureProperty: 'name', geoJsonPath: '/assets/geojsons/bengaluru/metro_nearest_regions.geojson', featureIdentifier: 'Yellow Line' },
   { displayName: 'Purple Line', featureProperty: 'name', geoJsonPath: '/assets/geojsons/bengaluru/metro_nearest_regions.geojson', featureIdentifier: 'Purple Line' },
+  { displayName: 'Pink Line', featureProperty: 'name', geoJsonPath: '/assets/geojsons/bengaluru/metro_nearest_regions.geojson', featureIdentifier: 'Pink Line' },
 ];
 
 /**
